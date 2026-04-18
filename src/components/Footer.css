@@ -1,0 +1,197 @@
+/* ==================================================
+   FOOTER (Pilgrim Style matched to the real site)
+   ================================================== */
+
+.footer-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Community CTA ── */
+.community-cta {
+  background-color: #fff;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.community-cta__btn {
+  background: white;
+  border: 1px solid #111;
+  color: #111;
+  padding: 14px 40px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+}
+
+.community-cta__btn:hover {
+  background: #fecd1a;
+  border-color: #fecd1a;
+}
+
+/* ── Marquee ── */
+.marquee-wrapper {
+  background-color: #1d5f66; /* Teal color matching Pilgrim marquee */
+  color: #fff;
+  overflow: hidden;
+  padding: 16px 0;
+  /* Clip-path for slanted edges, common in modern sections */
+  clip-path: polygon(0 0, 100% 1vw, 100% 100%, 0 calc(100% - 1vw));
+  margin-top: -10px;
+  position: relative;
+  z-index: 10;
+}
+
+.marquee {
+  display: flex;
+  white-space: nowrap;
+}
+
+.marquee__track {
+  display: flex;
+  gap: 20px;
+  animation: marquee-scroll 24s linear infinite;
+}
+
+.marquee__text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-family: 'Inter', sans-serif;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* Moves halfway assuming repeated content spans more than viewport */
+  }
+}
+
+/* ── Main Footer ── */
+.footer {
+  background-color: #F0FAF9; /* Light pale blue/mint */
+  font-family: 'Inter', sans-serif;
+  padding: 80px 32px 32px;
+  color: #333;
+}
+
+.footer__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer__col-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #111;
+  margin: 0 0 24px 0;
+  letter-spacing: 0.05em;
+}
+
+.footer__col-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer__col-list a {
+  font-size: 0.95rem;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer__col-list a:hover {
+  color: #00728c;
+}
+
+.footer__badge {
+  background-color: #fecd1a;
+  color: #111;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.footer__socials a {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid #111;
+  color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.footer__socials a svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer__socials a:hover {
+  background: #111;
+  color: #F0FAF9;
+  transform: translateY(-3px);
+}
+
+.footer__bottom {
+  max-width: 1280px;
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.footer__bottom p {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .marquee-wrapper {
+    clip-path: none;
+  }
+  .footer {
+    padding: 60px 20px 24px;
+  }
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

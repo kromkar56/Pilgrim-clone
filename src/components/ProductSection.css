@@ -1,0 +1,251 @@
+.prod-section {
+  background: #fff;
+  padding: 48px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.prod-section__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.prod-section__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 16px;
+}
+
+.prod-section__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #111;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.prod-section__subtitle {
+  font-size: 0.85rem;
+  color: #777;
+  margin: 0;
+  font-weight: 400;
+}
+
+.prod-section__view-all {
+  background: none;
+  border: 2px solid #111;
+  padding: 8px 18px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #111;
+  font-family: 'Inter', sans-serif;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.prod-section__view-all:hover {
+  background: #fecd1a;
+  border-color: #fecd1a;
+}
+
+.prod-section__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Product Card */
+.prod-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.prod-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.09);
+  border-color: #ddd;
+}
+
+.prod-card__img {
+  position: relative;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prod-card__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #fecd1a;
+  color: #111;
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.08em;
+  font-family: 'Inter', sans-serif;
+}
+
+.prod-card__img-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.prod-card:hover .prod-card__img-photo {
+  transform: scale(1.05);
+}
+
+.prod-card__wish {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.2s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.prod-card__wish:hover {
+  color: #e91e63;
+  border-color: #e91e63;
+  transform: scale(1.1);
+}
+
+.prod-card__body {
+  padding: 14px 16px 16px;
+}
+
+.prod-card__name {
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.prod-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.prod-card__stars {
+  color: #fecd1a;
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+}
+
+.prod-card__rating-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.prod-card__reviews {
+  font-size: 0.72rem;
+  color: #888;
+}
+
+.prod-card__price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.prod-card__price {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #111;
+}
+
+.prod-card__mrp {
+  font-size: 0.8rem;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.prod-card__off {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.prod-card__btn {
+  width: 100%;
+  padding: 10px 0;
+  background: #fecd1a;
+  color: #111;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+}
+
+.prod-card__btn:hover {
+  background: #f5c200;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(254, 205, 26, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .prod-section__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .prod-section {
+    padding: 32px 0;
+  }
+  .prod-section__inner {
+    padding: 0 16px;
+  }
+  .prod-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .prod-card__img {
+    height: 160px;
+  }
+  .prod-card__emoji {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .prod-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
